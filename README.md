@@ -1,1 +1,1 @@
-https://seraphimwtf.netlify.app/
+https://seraphim.wtf
